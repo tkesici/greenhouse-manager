@@ -5,7 +5,7 @@ import {isAdmin} from "./helpers.js";
 
 dotenv.config();
 
-const JWT_SECRET = 'REDACTED';
+export const JWT_SECRET = 'REDACTED';
 const AUTH_ENABLED = true;
 const bypassRoutes = ['/','/login', '/register'];
 
