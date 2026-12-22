@@ -5,7 +5,8 @@ import {isAdmin} from "./helpers.js";
 
 dotenv.config();
 
-export const JWT_SECRET = 'REDACTED';
+export const JWT_SECRET = process.env.JWT_SECRET;
+if (!JWT_SECRET) throw new Error('JWT_SECRET environment variable is not set');
 const AUTH_ENABLED = true;
 const bypassRoutes = ['/','/login', '/register'];
 
